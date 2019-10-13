@@ -14,3 +14,11 @@
 ## 開発時に指定が必要な環境変数
 
 - WP_BASE_URL (WordPress の URL)
+
+## 開発のルール
+
+- ブランチ戦略は [Github flow](https://guides.github.com/introduction/flow/) へ沿う
+  * が、現状テストが充実しているとは言いがたいので、develop ブランチを用意する
+    - master ブランチ = 本番環境
+    - develop ブランチ = 開発環境
+  * 将来的には完全に Github flow にしたい
